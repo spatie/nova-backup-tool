@@ -9,7 +9,7 @@ This [Nova](https://nova.laravel.com) tool lets you:
 - download a backup
 - delete a backup
 
-Behind the scenes [spatie/laravel-backup](https://docs.spatie.be/laravel-backup) is used.
+Behind the scenes [spatie/laravel-backup](https://spatie.be/docs/laravel-backup) is used.
 
 ![screenshot of the backup tool](https://spatie.github.io/nova-backup-tool/screenshot.png)
 
@@ -27,11 +27,11 @@ We highly appreciate you sending us a postcard from your hometown, mentioning wh
 
 This package requires PHP 8.3 or higher, Laravel 12 or 13, and Laravel Nova 5.
 
-Make sure you meet [the requirements for installing spatie/laravel-backup](https://docs.spatie.be/laravel-backup/v6/requirements).
+Make sure you meet [the requirements for installing spatie/laravel-backup](https://spatie.be/docs/laravel-backup/v6/requirements).
 
 ## Installation
 
-First you must install [spatie/laravel-backup](https://docs.spatie.be/laravel-backup) into your Laravel app. The installation instructions are [here](https://docs.spatie.be/laravel-backup/v6/installation-and-setup). When successfull running `php artisan backup:run` on the terminal should create a backup and `php artisan backup:list` should return a list with an overview of all backup disks.
+First you must install [spatie/laravel-backup](https://spatie.be/docs/laravel-backup) into your Laravel app. The installation instructions are [here](https://spatie.be/docs/laravel-backup/v6/installation-and-setup). When successfull running `php artisan backup:run` on the terminal should create a backup and `php artisan backup:list` should return a list with an overview of all backup disks.
 
 You can install the nova tool in to a Laravel app that uses [Nova](https://nova.laravel.com) via composer:
 
